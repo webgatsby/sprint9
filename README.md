@@ -1,18 +1,12 @@
+## Использование
+
 1. Поднять окружение
-
-```bash
-docker-compose up -d --build
-```
-
-2. Зайти на `https://localhost:3000`
-
-3. Взять креды `paige.gonzales`:`bionicpro123`
-
-4. MFA по FreeOTP (предложит отсканировать QR)
-
-5. См. отчёт
-
-6. Посмотреть Airflow: `http://localhost:8083`. Креды `admin`:`admin`
+2. docker-compose up -d --build (все должно быть в статусе UP, перезапускать при ошибках)
+3. Зайти на `https://localhost:3000`
+4. Взять креды `paige.gonzales`:`bionicpro123`
+5. MFA по FreeOTP (предложит отсканировать QR)
+6. См. отчёт
+7. Посмотреть Airflow: `http://localhost:8083`. Креды `admin`:`admin`
 
 
 ## Обзор системы
@@ -42,8 +36,6 @@ docker-compose up -d --build
 | Nginx CDN | http://localhost:8888 | CDN для отчетов |
 | Kafka UI | http://localhost:8082 | Kafka управление |
 | Debezium | http://localhost:8084 | CDC коннектор |
-
-```
 
 ### Тестирование предзагруженных отчетов
 
